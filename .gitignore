@@ -1,0 +1,4 @@
+notes.db
+.claude/
+__pycache__/
+*.pyc
